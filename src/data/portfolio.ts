@@ -45,21 +45,18 @@ export const EXPERIENCE = [
 
 export const PROJECTS = [
   {
-    code: "PROJECT 01",
     title: "Neural Network Based Encryption & Decryption",
     description:
       "Designed a neural-network-based system for encryption and decryption. The trained models generate encryption patterns to encode data and reconstruct the original data during decryption.",
     tags: ["Python", "Machine Learning", "Neural Networks"],
   },
   {
-    code: "PROJECT 02",
     title: "Image Recognition",
     description:
       "Developed an image recognition system using preprocessing techniques including noise removal, normalization, and segmentation. Extracted image features and applied K-Nearest Neighbors (K-NN) classification.",
     tags: ["MATLAB", "Image Processing", "K-NN"],
   },
   {
-    code: "PROJECT 03",
     title: "Virtual Reality Based 3D Animation",
     description:
       "Created 3D models, animations, and immersive VR environments. Integrated scenes into Unity and implemented interaction, navigation, and object manipulation, with attention to smooth VR performance.",

@@ -114,7 +114,7 @@ function Index() {
 
         <section id="about" className="py-16 md:py-20">
           <div className="mx-auto w-[min(1100px,90%)]">
-            <p className="text-xs font-extrabold tracking-[0.18em] text-primary uppercase">01 / About</p>
+            <p className="text-xs font-extrabold tracking-[0.18em] text-primary uppercase">About</p>
             <h2 className="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">A little about me</h2>
             <div className="mt-7 grid gap-6 md:grid-cols-[1.2fr_0.8fr]">
               <div className="rounded-2xl border border-border bg-card p-6 sm:p-7">
@@ -146,7 +146,7 @@ function Index() {
 
         <section id="skills" className="bg-band py-16 md:py-20">
           <div className="mx-auto w-[min(1100px,90%)]">
-            <p className="text-xs font-extrabold tracking-[0.18em] text-primary uppercase">02 / Toolkit</p>
+            <p className="text-xs font-extrabold tracking-[0.18em] text-primary uppercase">Toolkit</p>
             <h2 className="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">Technical skills</h2>
             <p className="mt-2 max-w-2xl text-muted-foreground">
               Technologies and tools listed in my resume.
@@ -164,7 +164,7 @@ function Index() {
 
         <section id="experience" className="py-16 md:py-20">
           <div className="mx-auto w-[min(1100px,90%)]">
-            <p className="text-xs font-extrabold tracking-[0.18em] text-primary uppercase">03 / Experience</p>
+            <p className="text-xs font-extrabold tracking-[0.18em] text-primary uppercase">Experience</p>
             <h2 className="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">Internship &amp; research</h2>
             <div className="mt-7 grid gap-4">
               {EXPERIENCE.map((item) => (
@@ -186,7 +186,7 @@ function Index() {
 
         <section id="projects" className="bg-band py-16 md:py-20">
           <div className="mx-auto w-[min(1100px,90%)]">
-            <p className="text-xs font-extrabold tracking-[0.18em] text-primary uppercase">04 / Selected work</p>
+            <p className="text-xs font-extrabold tracking-[0.18em] text-primary uppercase">Selected work</p>
             <h2 className="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">Academic projects</h2>
             <p className="mt-2 max-w-2xl text-muted-foreground">
               Project summaries based on the work described in my resume.
@@ -194,13 +194,10 @@ function Index() {
             <div className="mt-7 grid gap-4 md:grid-cols-2">
               {PROJECTS.map((project) => (
                 <article
-                  key={project.code}
+                  key={project.title}
                   className="flex flex-col rounded-2xl border border-border bg-card p-6"
                 >
-                  <span className="text-xs font-extrabold tracking-[0.12em] text-primary">
-                    {project.code}
-                  </span>
-                  <h3 className="mt-2 text-xl font-bold text-foreground">{project.title}</h3>
+                  <h3 className="text-xl font-bold text-foreground">{project.title}</h3>
                   <p className="mt-2.5 flex-1 text-sm leading-relaxed text-muted-foreground">
                     {project.description}
                   </p>
@@ -222,7 +219,7 @@ function Index() {
 
         <section id="education" className="py-16 md:py-20">
           <div className="mx-auto w-[min(1100px,90%)]">
-            <p className="text-xs font-extrabold tracking-[0.18em] text-primary uppercase">05 / Education</p>
+            <p className="text-xs font-extrabold tracking-[0.18em] text-primary uppercase">Education</p>
             <h2 className="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">Academic background</h2>
             <div className="mt-7 grid gap-4 md:grid-cols-3">
               {EDUCATION.map((edu) => (
@@ -243,7 +240,7 @@ function Index() {
 
         <section id="certifications" className="bg-band py-16 md:py-20">
           <div className="mx-auto w-[min(1100px,90%)]">
-            <p className="text-xs font-extrabold tracking-[0.18em] text-primary uppercase">06 / Learning</p>
+            <p className="text-xs font-extrabold tracking-[0.18em] text-primary uppercase">Learning</p>
             <h2 className="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">Certifications</h2>
             <div className="mt-7 grid gap-3.5 sm:grid-cols-2">
               {CERTIFICATIONS.map((cert) => (
@@ -269,7 +266,7 @@ function Index() {
             <div className="grid gap-8 rounded-3xl bg-navy p-8 text-navy-foreground md:grid-cols-2 md:p-11">
               <div>
                 <p className="text-xs font-extrabold tracking-[0.18em] text-navy-muted uppercase">
-                  07 / Contact
+                  Contact
                 </p>
                 <h2 className="mt-2.5 text-3xl leading-tight font-bold sm:text-4xl">
                   Let&apos;s build
