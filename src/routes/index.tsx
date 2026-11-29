@@ -1,5 +1,15 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { ArrowDown, ArrowUpRight, Check, Mail, MapPin, Phone } from "lucide-react";
+import {
+  ArrowDown,
+  ArrowUpRight,
+  Check,
+  Code2,
+  GraduationCap,
+  Mail,
+  MapPin,
+  Phone,
+  Sparkles,
+} from "lucide-react";
 import profilePhoto from "@/assets/yashaswini-passport.png.asset.json";
 import {
   ABOUT_FACTS,
@@ -28,7 +38,9 @@ export const Route = createFileRoute("/")({
           "Yashaswini Veeranki — Python Full Stack Developer portfolio featuring internship experience, IoT research, academic projects, and education.",
       },
       { property: "og:type", content: "website" },
+      { property: "og:image", content: profilePhoto.url },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: profilePhoto.url },
     ],
   }),
   component: Index,
@@ -53,62 +65,136 @@ function Index() {
       </header>
 
       <main id="home">
-        <section className="hero-surface border-b border-border py-16 md:py-22">
-          <div className="mx-auto grid w-[min(1100px,90%)] items-center gap-10 md:grid-cols-[1.45fr_0.85fr] md:gap-12">
-            <div>
-              <p className="text-xs font-extrabold tracking-[0.18em] text-primary uppercase">
-                Computer Science Engineer · Developer
-              </p>
-              <h1 className="mt-4 text-5xl leading-[1.03] font-extrabold tracking-tight sm:text-6xl md:text-7xl">
-                Hi, I&apos;m
-                <br />
-                <span className="text-primary">Yashaswini</span>
-                <br />
-                Veeranki.
-              </h1>
-              <p className="mt-5 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">
-                A Computer Science and Engineering graduate focused on Python and full stack
-                development, with hands-on internship and research experience across web
-                technologies and IoT.
-              </p>
-              <div className="mt-7 flex flex-wrap gap-3">
-                <a
-                  href="#projects"
-                  className="inline-flex items-center gap-2 rounded-lg bg-primary px-5 py-3 text-sm font-bold text-primary-foreground transition-opacity hover:opacity-90"
-                >
-                  Explore my work
-                  <ArrowDown className="h-4 w-4" aria-hidden="true" />
-                </a>
-                <a
-                  href="#contact"
-                  className="inline-flex items-center rounded-lg border border-border bg-card px-5 py-3 text-sm font-bold text-foreground transition-colors hover:border-primary/40 hover:text-primary"
-                >
-                  Get in touch
-                </a>
+        <section className="hero-surface relative isolate overflow-hidden border-b border-border">
+          <div className="hero-grid absolute inset-0 -z-20" aria-hidden="true" />
+          <div
+            className="hero-glow absolute -top-28 right-[8%] -z-10 h-80 w-80 rounded-full"
+            aria-hidden="true"
+          />
+
+          <div className="mx-auto w-[min(1100px,90%)] py-14 sm:py-16 lg:py-20">
+            <div className="grid items-center gap-14 md:grid-cols-[1.08fr_0.92fr] md:gap-10 lg:gap-14">
+              <div className="hero-enter">
+                <div className="inline-flex items-center gap-2.5 rounded-full border border-primary/20 bg-card/80 px-3.5 py-2 text-xs font-bold text-foreground shadow-sm backdrop-blur-sm">
+                  <span className="relative flex h-2 w-2" aria-hidden="true">
+                    <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary opacity-40" />
+                    <span className="relative inline-flex h-2 w-2 rounded-full bg-primary" />
+                  </span>
+                  Open to software development opportunities
+                </div>
+
+                <p className="mt-7 text-xs font-extrabold tracking-[0.2em] text-primary uppercase">
+                  Python Full Stack Developer
+                </p>
+                <h1 className="mt-3 text-[clamp(3.5rem,7.2vw,6.8rem)] leading-[0.94] font-extrabold tracking-[-0.045em]">
+                  Hi, I&apos;m
+                  <span className="block text-primary">Yashaswini</span>
+                  <span className="block">Veeranki.</span>
+                </h1>
+                <p className="mt-7 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">
+                  I build practical digital experiences with Python and modern web technologies,
+                  backed by hands-on full stack development and IoT research experience.
+                </p>
+
+                <div className="mt-8 flex flex-wrap gap-3">
+                  <a
+                    href="#projects"
+                    className="group inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-3.5 text-sm font-bold text-primary-foreground shadow-lg shadow-primary/20 transition-all hover:-translate-y-0.5 hover:shadow-xl hover:shadow-primary/25"
+                  >
+                    Explore my work
+                    <ArrowUpRight
+                      className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                      aria-hidden="true"
+                    />
+                  </a>
+                  <a
+                    href="#contact"
+                    className="inline-flex items-center gap-2 rounded-xl border border-border bg-card/80 px-5 py-3.5 text-sm font-bold text-foreground shadow-sm backdrop-blur-sm transition-all hover:-translate-y-0.5 hover:border-primary/40 hover:text-primary"
+                  >
+                    <Mail className="h-4 w-4" aria-hidden="true" />
+                    Let&apos;s talk
+                  </a>
+                </div>
+              </div>
+
+              <div className="hero-enter hero-enter-delay relative mx-auto w-full max-w-[340px] md:mx-0 md:justify-self-end lg:max-w-[370px]">
+                <div
+                  className="absolute -inset-4 -z-10 rotate-3 rounded-[2.5rem] bg-primary/10"
+                  aria-hidden="true"
+                />
+                <div
+                  className="absolute -inset-4 -z-20 -rotate-3 rounded-[2.5rem] border border-primary/15"
+                  aria-hidden="true"
+                />
+
+                <aside className="overflow-hidden rounded-[2rem] border border-border bg-card p-3 shadow-2xl shadow-primary/15">
+                  <div className="flex items-center justify-between px-3 pt-1 pb-3">
+                    <span className="text-[10px] font-extrabold tracking-[0.2em] text-muted-foreground uppercase">
+                      Developer profile
+                    </span>
+                    <div className="flex gap-1.5" aria-hidden="true">
+                      <span className="h-2 w-2 rounded-full bg-primary/20" />
+                      <span className="h-2 w-2 rounded-full bg-primary/40" />
+                      <span className="h-2 w-2 rounded-full bg-primary" />
+                    </div>
+                  </div>
+                  <img
+                    src={profilePhoto.url}
+                    alt="Yashaswini Veeranki, Python Full Stack Developer"
+                    width={350}
+                    height={450}
+                    fetchPriority="high"
+                    className="aspect-[35/45] w-full rounded-[1.4rem] bg-cobalt-soft object-cover object-top"
+                  />
+                  <div className="flex items-center justify-between gap-4 px-3 pt-4 pb-2">
+                    <div>
+                      <h2 className="text-xl font-bold tracking-tight">Python Full Stack</h2>
+                      <p className="mt-1 text-sm text-muted-foreground">Developer · CSE (IoT)</p>
+                    </div>
+                    <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-cobalt-soft text-primary">
+                      <Code2 className="h-5 w-5" aria-hidden="true" />
+                    </span>
+                  </div>
+                </aside>
+
+                <div className="hero-float absolute top-16 -left-5 flex items-center gap-3 rounded-2xl border border-border bg-card/95 p-3.5 shadow-xl shadow-primary/10 backdrop-blur-md sm:-left-10">
+                  <span className="grid h-9 w-9 place-items-center rounded-xl bg-cobalt-soft text-primary">
+                    <Sparkles className="h-4 w-4" aria-hidden="true" />
+                  </span>
+                  <div>
+                    <p className="text-xs font-extrabold text-foreground">Open to work</p>
+                    <p className="mt-0.5 text-[11px] text-muted-foreground">Entry-level opportunities</p>
+                  </div>
+                </div>
+
+                <div className="hero-float-delay absolute -right-3 -bottom-5 rounded-2xl border border-border bg-card/95 px-4 py-3 shadow-xl shadow-primary/10 backdrop-blur-md sm:-right-7">
+                  <p className="text-[10px] font-extrabold tracking-[0.16em] text-primary uppercase">Core stack</p>
+                  <p className="mt-1 text-xs font-bold text-foreground">Python · React · Node.js</p>
+                </div>
               </div>
             </div>
 
-            <aside className="max-w-md rounded-3xl bg-navy p-7 text-navy-foreground shadow-xl">
-              <img
-                src={profilePhoto.url}
-                alt="Yashaswini Veeranki"
-                width={350}
-                height={450}
-                fetchPriority="high"
-                className="mx-auto mb-6 aspect-[35/45] w-full max-w-[260px] rounded-lg border border-navy-border bg-card object-cover object-top"
-              />
-              <p className="text-xs font-bold tracking-[0.18em] text-navy-muted uppercase">My Profile</p>
-              <h2 className="mt-1.5 text-2xl font-bold">Python Full Stack Developer</h2>
-              <p className="mt-2 text-sm leading-relaxed text-navy-muted">
-                Building my skills in software development, web applications, and practical
-                technology solutions.
-              </p>
-              <div className="mt-5 border-t border-navy-border pt-4 text-sm text-cobalt-soft">
-                B.Tech · CSE (Internet of Things)
-                <br />
-                Class of 2025 · 7.7 CGPA
+            <div className="mt-16 flex flex-col gap-5 border-t border-border/80 pt-6 sm:flex-row sm:items-center sm:justify-between">
+              <a
+                href="#about"
+                className="group inline-flex items-center gap-3 text-xs font-extrabold tracking-[0.14em] text-muted-foreground uppercase transition-colors hover:text-primary"
+              >
+                <span className="grid h-9 w-9 place-items-center rounded-full border border-border bg-card transition-colors group-hover:border-primary/40">
+                  <ArrowDown className="h-4 w-4 transition-transform group-hover:translate-y-0.5" aria-hidden="true" />
+                </span>
+                Scroll to discover
+              </a>
+              <div className="flex flex-wrap gap-x-6 gap-y-3 text-sm text-muted-foreground">
+                <span className="inline-flex items-center gap-2">
+                  <GraduationCap className="h-4 w-4 text-primary" aria-hidden="true" />
+                  2025 CSE Graduate
+                </span>
+                <span className="inline-flex items-center gap-2">
+                  <MapPin className="h-4 w-4 text-primary" aria-hidden="true" />
+                  Telangana, India
+                </span>
               </div>
-            </aside>
+            </div>
           </div>
         </section>
 
