@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ArrowDown, ArrowUpRight, Check, Mail, MapPin, Phone } from "lucide-react";
+import profilePhoto from "@/assets/yashaswini-profile.jpg.asset.json";
 import {
   ABOUT_FACTS,
   CERTIFICATIONS,
@@ -88,9 +89,14 @@ function Index() {
             </div>
 
             <aside className="max-w-md rounded-3xl bg-navy p-7 text-navy-foreground shadow-xl">
-              <div className="mb-6 grid h-18 w-18 place-items-center rounded-2xl bg-cobalt-soft font-display text-2xl font-extrabold text-navy">
-                YV
-              </div>
+              <img
+                src={profilePhoto.url}
+                alt="Yashaswini Veeranki"
+                width={600}
+                height={800}
+                fetchPriority="high"
+                className="mb-6 aspect-[4/5] max-h-80 w-full rounded-lg object-cover object-center"
+              />
               <p className="text-xs font-bold tracking-[0.18em] text-navy-muted uppercase">My Profile</p>
               <h2 className="mt-1.5 text-2xl font-bold">Python Full Stack Developer</h2>
               <p className="mt-2 text-sm leading-relaxed text-navy-muted">
