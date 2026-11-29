@@ -49,8 +49,7 @@ export function ContactForm() {
   const inputClass = "h-11 bg-card text-card-foreground";
 
   return (
-    <form onSubmit={handleSubmit} noValidate className="mt-8 border-t border-navy-border pt-7">
-      <h3 className="mb-5 text-xl font-bold">Send a message</h3>
+    <form onSubmit={handleSubmit} noValidate aria-labelledby="message-heading" className="mt-7">
       <fieldset disabled={sending} className="grid min-w-0 gap-4">
         <div className="grid gap-4 sm:grid-cols-2">
           <div className="grid gap-2">
@@ -68,7 +67,7 @@ export function ContactForm() {
               aria-describedby={errors.name ? "name-error" : undefined}
             />
             {errors.name && (
-              <p id="name-error" className="text-sm text-navy-foreground">
+              <p id="name-error" className="text-sm text-destructive">
                 {errors.name}
               </p>
             )}
@@ -89,7 +88,7 @@ export function ContactForm() {
               aria-describedby={errors.email ? "email-error" : undefined}
             />
             {errors.email && (
-              <p id="email-error" className="text-sm text-navy-foreground">
+              <p id="email-error" className="text-sm text-destructive">
                 {errors.email}
               </p>
             )}
@@ -109,7 +108,7 @@ export function ContactForm() {
             aria-describedby={errors.subject ? "subject-error" : undefined}
           />
           {errors.subject && (
-            <p id="subject-error" className="text-sm text-navy-foreground">
+            <p id="subject-error" className="text-sm text-destructive">
               {errors.subject}
             </p>
           )}
@@ -129,14 +128,14 @@ export function ContactForm() {
             aria-describedby={errors.message ? "message-error" : undefined}
           />
           {errors.message && (
-            <p id="message-error" className="text-sm text-navy-foreground">
+            <p id="message-error" className="text-sm text-destructive">
               {errors.message}
             </p>
           )}
         </div>
         <Button
           type="submit"
-          variant="secondary"
+          variant="default"
           size="lg"
           className="w-full sm:w-fit"
           disabled={sending}
@@ -157,7 +156,7 @@ export function ContactForm() {
           </p>
         )}
         {status === "error" && (
-          <p role="alert">Your message couldn’t be sent. Please try again or email me directly.</p>
+          <p role="alert" className="text-destructive">Your message couldn’t be sent. Please try again or email me directly.</p>
         )}
       </div>
     </form>

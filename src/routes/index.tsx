@@ -433,9 +433,14 @@ function Index() {
                     );
                   })}
                 </div>
-                <ContactForm />
               </div>
             </div>
+          </div>
+        </section>
+        <section id="message" aria-labelledby="message-heading" className="scroll-mt-20 border-t border-border bg-band py-16 md:py-20">
+          <div className="mx-auto w-[min(680px,90%)]">
+            <h2 id="message-heading" className="text-3xl font-bold sm:text-4xl">Send a message</h2>
+            <ContactForm />
           </div>
         </section>
       </main>
