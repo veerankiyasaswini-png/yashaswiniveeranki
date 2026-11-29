@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ArrowDown, ArrowUpRight, Check, Mail, MapPin, Phone } from "lucide-react";
-import profilePhoto from "@/assets/yashaswini-profile.jpg.asset.json";
+import profilePhoto from "@/assets/yashaswini-professional.png.asset.json";
 import {
   ABOUT_FACTS,
   CERTIFICATIONS,
