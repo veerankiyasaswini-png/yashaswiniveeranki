@@ -11,6 +11,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import profilePhoto from "@/assets/yashaswini-passport.png.asset.json";
+import { ContactForm } from "@/components/contact-form";
 import {
   ABOUT_FACTS,
   CERTIFICATIONS,
@@ -54,9 +55,16 @@ function Index() {
           <a href="#home" className="font-display text-xl font-extrabold tracking-tight">
             YASHASWINI<span className="text-primary">.</span>
           </a>
-          <nav aria-label="Primary" className="flex items-center gap-4 overflow-x-auto text-sm text-muted-foreground sm:gap-6">
+          <nav
+            aria-label="Primary"
+            className="flex items-center gap-4 overflow-x-auto text-sm text-muted-foreground sm:gap-6"
+          >
             {NAV_LINKS.map((link) => (
-              <a key={link.href} href={link.href} className="whitespace-nowrap transition-colors hover:text-primary">
+              <a
+                key={link.href}
+                href={link.href}
+                className="whitespace-nowrap transition-colors hover:text-primary"
+              >
                 {link.label}
               </a>
             ))}
@@ -163,12 +171,16 @@ function Index() {
                   </span>
                   <div>
                     <p className="text-xs font-extrabold text-foreground">Open to work</p>
-                    <p className="mt-0.5 text-[11px] text-muted-foreground">Entry-level opportunities</p>
+                    <p className="mt-0.5 text-[11px] text-muted-foreground">
+                      Entry-level opportunities
+                    </p>
                   </div>
                 </div>
 
                 <div className="hero-float-delay absolute -right-3 -bottom-5 rounded-2xl border border-border bg-card/95 px-4 py-3 shadow-xl shadow-primary/10 backdrop-blur-md sm:-right-7">
-                  <p className="text-[10px] font-extrabold tracking-[0.16em] text-primary uppercase">Core stack</p>
+                  <p className="text-[10px] font-extrabold tracking-[0.16em] text-primary uppercase">
+                    Core stack
+                  </p>
                   <p className="mt-1 text-xs font-bold text-foreground">Python · React · Node.js</p>
                 </div>
               </div>
@@ -180,7 +192,10 @@ function Index() {
                 className="group inline-flex items-center gap-3 text-xs font-extrabold tracking-[0.14em] text-muted-foreground uppercase transition-colors hover:text-primary"
               >
                 <span className="grid h-9 w-9 place-items-center rounded-full border border-border bg-card transition-colors group-hover:border-primary/40">
-                  <ArrowDown className="h-4 w-4 transition-transform group-hover:translate-y-0.5" aria-hidden="true" />
+                  <ArrowDown
+                    className="h-4 w-4 transition-transform group-hover:translate-y-0.5"
+                    aria-hidden="true"
+                  />
                 </span>
                 Scroll to discover
               </a>
@@ -201,7 +216,9 @@ function Index() {
         <section id="about" className="py-16 md:py-20">
           <div className="mx-auto w-[min(1100px,90%)]">
             <p className="text-xs font-extrabold tracking-[0.18em] text-primary uppercase">About</p>
-            <h2 className="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">A little about me</h2>
+            <h2 className="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">
+              A little about me
+            </h2>
             <div className="mt-7 grid gap-6 md:grid-cols-[1.2fr_0.8fr]">
               <div className="rounded-2xl border border-border bg-card p-6 sm:p-7">
                 <p className="leading-relaxed text-muted-foreground">
@@ -209,9 +226,9 @@ function Index() {
                   development. My experience includes developing full-stack web applications during
                   an internship, contributing to IoT research, and building academic projects
                   involving machine learning, image recognition, and virtual reality. I enjoy
-                  learning new technologies and applying technical knowledge to real-world
-                  problems. I&apos;m currently looking to grow in a software development role, with
-                  a particular interest in Python full stack development.
+                  learning new technologies and applying technical knowledge to real-world problems.
+                  I&apos;m currently looking to grow in a software development role, with a
+                  particular interest in Python full stack development.
                 </p>
               </div>
               <div className="grid gap-3">
@@ -232,7 +249,9 @@ function Index() {
 
         <section id="skills" className="bg-band py-16 md:py-20">
           <div className="mx-auto w-[min(1100px,90%)]">
-            <p className="text-xs font-extrabold tracking-[0.18em] text-primary uppercase">Toolkit</p>
+            <p className="text-xs font-extrabold tracking-[0.18em] text-primary uppercase">
+              Toolkit
+            </p>
             <h2 className="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">Technical skills</h2>
             <p className="mt-2 max-w-2xl text-muted-foreground">
               Technologies and tools listed in my resume.
@@ -240,7 +259,9 @@ function Index() {
             <div className="mt-7 grid gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
               {SKILLS.map((skill) => (
                 <div key={skill.name} className="rounded-xl border border-border bg-card p-5">
-                  <strong className="block text-base font-bold text-foreground">{skill.name}</strong>
+                  <strong className="block text-base font-bold text-foreground">
+                    {skill.name}
+                  </strong>
                   <span className="mt-1 block text-sm text-muted-foreground">{skill.detail}</span>
                 </div>
               ))}
@@ -250,8 +271,12 @@ function Index() {
 
         <section id="experience" className="py-16 md:py-20">
           <div className="mx-auto w-[min(1100px,90%)]">
-            <p className="text-xs font-extrabold tracking-[0.18em] text-primary uppercase">Experience</p>
-            <h2 className="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">Internship &amp; research</h2>
+            <p className="text-xs font-extrabold tracking-[0.18em] text-primary uppercase">
+              Experience
+            </p>
+            <h2 className="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">
+              Internship &amp; research
+            </h2>
             <div className="mt-7 grid gap-4">
               {EXPERIENCE.map((item) => (
                 <article
@@ -262,7 +287,9 @@ function Index() {
                   <div>
                     <h3 className="text-lg font-bold text-foreground">{item.role}</h3>
                     <p className="mt-0.5 text-sm text-muted-foreground">{item.org}</p>
-                    <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{item.summary}</p>
+                    <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                      {item.summary}
+                    </p>
                   </div>
                 </article>
               ))}
@@ -272,8 +299,12 @@ function Index() {
 
         <section id="projects" className="bg-band py-16 md:py-20">
           <div className="mx-auto w-[min(1100px,90%)]">
-            <p className="text-xs font-extrabold tracking-[0.18em] text-primary uppercase">Selected work</p>
-            <h2 className="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">Academic projects</h2>
+            <p className="text-xs font-extrabold tracking-[0.18em] text-primary uppercase">
+              Selected work
+            </p>
+            <h2 className="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">
+              Academic projects
+            </h2>
             <p className="mt-2 max-w-2xl text-muted-foreground">
               Project summaries based on the work described in my resume.
             </p>
@@ -305,8 +336,12 @@ function Index() {
 
         <section id="education" className="py-16 md:py-20">
           <div className="mx-auto w-[min(1100px,90%)]">
-            <p className="text-xs font-extrabold tracking-[0.18em] text-primary uppercase">Education</p>
-            <h2 className="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">Academic background</h2>
+            <p className="text-xs font-extrabold tracking-[0.18em] text-primary uppercase">
+              Education
+            </p>
+            <h2 className="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">
+              Academic background
+            </h2>
             <div className="mt-7 grid gap-4 md:grid-cols-3">
               {EDUCATION.map((edu) => (
                 <article key={edu.degree} className="rounded-2xl border border-border bg-card p-6">
@@ -326,7 +361,9 @@ function Index() {
 
         <section id="certifications" className="bg-band py-16 md:py-20">
           <div className="mx-auto w-[min(1100px,90%)]">
-            <p className="text-xs font-extrabold tracking-[0.18em] text-primary uppercase">Learning</p>
+            <p className="text-xs font-extrabold tracking-[0.18em] text-primary uppercase">
+              Learning
+            </p>
             <h2 className="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">Certifications</h2>
             <div className="mt-7 grid gap-3.5 sm:grid-cols-2">
               {CERTIFICATIONS.map((cert) => (
@@ -338,7 +375,9 @@ function Index() {
                     <Check className="h-4 w-4" aria-hidden="true" />
                   </span>
                   <div>
-                    <strong className="block text-sm font-bold text-foreground">{cert.title}</strong>
+                    <strong className="block text-sm font-bold text-foreground">
+                      {cert.title}
+                    </strong>
                     <span className="text-xs text-muted-foreground">{cert.subtitle}</span>
                   </div>
                 </div>
@@ -360,38 +399,41 @@ function Index() {
                   something meaningful.
                 </h2>
                 <p className="mt-3 max-w-md text-sm leading-relaxed text-navy-muted">
-                  I&apos;m interested in entry-level software development opportunities and connecting
-                  with people working on useful technology.
+                  I&apos;m interested in entry-level software development opportunities and
+                  connecting with people working on useful technology.
                 </p>
               </div>
-              <div className="grid content-center gap-3 text-sm">
-                {CONTACT_LINKS.map((item) => {
-                  const Icon =
-                    item.icon === "mail"
-                      ? Mail
-                      : item.icon === "phone"
-                        ? Phone
-                        : item.icon === "location"
-                          ? MapPin
-                          : ArrowUpRight;
-                  return (
-                    <div key={item.label} className="flex items-center gap-2.5">
-                      <Icon className="h-4 w-4 shrink-0 text-navy-muted" aria-hidden="true" />
-                      {item.href ? (
-                        <a
-                          href={item.href}
-                          target={item.href.startsWith("http") ? "_blank" : undefined}
-                          rel={item.href.startsWith("http") ? "noopener noreferrer" : undefined}
-                          className="underline decoration-navy-muted/60 underline-offset-4 transition-colors hover:text-cobalt-soft"
-                        >
-                          {item.label}
-                        </a>
-                      ) : (
-                        <span>{item.label}</span>
-                      )}
-                    </div>
-                  );
-                })}
+              <div className="min-w-0">
+                <div className="grid content-center gap-3 text-sm">
+                  {CONTACT_LINKS.map((item) => {
+                    const Icon =
+                      item.icon === "mail"
+                        ? Mail
+                        : item.icon === "phone"
+                          ? Phone
+                          : item.icon === "location"
+                            ? MapPin
+                            : ArrowUpRight;
+                    return (
+                      <div key={item.label} className="flex items-center gap-2.5">
+                        <Icon className="h-4 w-4 shrink-0 text-navy-muted" aria-hidden="true" />
+                        {item.href ? (
+                          <a
+                            href={item.href}
+                            target={item.href.startsWith("http") ? "_blank" : undefined}
+                            rel={item.href.startsWith("http") ? "noopener noreferrer" : undefined}
+                            className="underline decoration-navy-muted/60 underline-offset-4 transition-colors hover:text-cobalt-soft"
+                          >
+                            {item.label}
+                          </a>
+                        ) : (
+                          <span>{item.label}</span>
+                        )}
+                      </div>
+                    );
+                  })}
+                </div>
+                <ContactForm />
               </div>
             </div>
           </div>
