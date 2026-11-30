@@ -1,0 +1,2 @@
+- [x] Verify the separate Send a message section.
+- [x] Rename the project to yashaswiniveeranki.
