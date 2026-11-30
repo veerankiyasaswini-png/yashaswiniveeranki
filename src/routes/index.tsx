@@ -10,7 +10,6 @@ import {
   Phone,
   Sparkles,
 } from "lucide-react";
-import profilePhoto from "@/assets/yashaswini-passport.png.asset.json";
 import { ContactForm } from "@/components/contact-form";
 import {
   ABOUT_FACTS,
@@ -39,9 +38,7 @@ export const Route = createFileRoute("/")({
           "Yashaswini Veeranki — Python Full Stack Developer portfolio featuring internship experience, IoT research, academic projects, and education.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:image", content: profilePhoto.url },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:image", content: profilePhoto.url },
     ],
   }),
   component: Index,
@@ -147,7 +144,7 @@ function Index() {
                     </div>
                   </div>
                   <img
-                    src={profilePhoto.url}
+                    src="/yashaswini-passport.png"
                     alt="Yashaswini Veeranki, Python Full Stack Developer"
                     width={350}
                     height={450}

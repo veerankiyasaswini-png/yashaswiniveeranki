@@ -29,5 +29,5 @@ use the editor.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
 
-- Store portfolio photos as Lovable asset pointers and import their URLs so shared media stays out of the repository.
+- Serve the portfolio profile photograph from public/yashaswini-passport.png using a local root-relative path so it deploys reliably on external hosts like Vercel.
 - Send contact messages through the EmailJS browser SDK using only its public account key and fixed service/template identifiers; keep validation and parameter mapping in a shared module so the form and tests use the same delivery contract.
